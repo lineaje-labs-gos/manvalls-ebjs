@@ -10,7 +10,7 @@
     "ortc-adapter": "^0.1.6",
     "rblob": "^1.0.3",
     "u-proto": "^7.0.2",
-    "websocket-driver": "^0.6.5",
+    "websocket-driver": ">=0.7.5",
     "y-callback": "^1.2.3",
     "y-emitter": "^12.4.3",
     "y-lock": "^3.1.2",
@@ -40,5 +40,11 @@
       "name": "Lineaje DepFixer",
       "email": "221268890+Lineaje-DepFixer@users.noreply.github.com"
     }
-  ]
+  ],
+  "overrides": {
+    "websocket-driver": ">=0.7.5"
+  },
+  "resolutions": {
+    "websocket-driver": ">=0.7.5"
+  }
 }
