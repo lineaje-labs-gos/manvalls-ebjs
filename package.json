@@ -1,6 +1,6 @@
 {
   "name": "ebjs",
-  "version": "6.23.6",
+  "version": "6.23.6-lineaje-01",
   "description": "Extensible Binary JavaScript Serialization",
   "main": "main.js",
   "dependencies": {
@@ -28,11 +28,17 @@
   },
   "repository": {
     "type": "git",
-    "url": "git://github.com/manvalls/ebjs.git"
+    "url": "https://github.com/lineaje-labs-gos/manvalls-ebjs"
   },
   "bugs": {
     "url": "https://github.com/manvalls/ebjs/issues"
   },
-  "author": "Manuel Valls Fernández <manolo@vlrz.es>",
-  "license": "Apache-2.0"
+  "author": "Manuel Valls Fern\u00e1ndez <manolo@vlrz.es>",
+  "license": "Apache-2.0",
+  "contributors": [
+    {
+      "name": "Lineaje DepFixer",
+      "email": "221268890+Lineaje-DepFixer@users.noreply.github.com"
+    }
+  ]
 }
